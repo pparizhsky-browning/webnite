@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebNite</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Open+Sans:wght@700&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="/assets/index-BPH5aVgM.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-Bcn5LlXv.css">
+</head>
+<body>
+    <div id="ui-layer">
+        <div id="start-screen">
+            <h1 class="logo">WEBNITE</h1>
+            <p class="subtitle">Drop In. Fight. Build. Win.</p>
+            <p>Click anywhere to Start</p>
+            <div class="controls">
+                <div class="key"><b>WASD</b> Move</div>
+                <div class="key"><b>Mouse</b> Look</div>
+                <div class="key"><b>Space</b> Jump</div>
+                <div class="key"><b>Shift</b> Sprint</div>
+                <div class="key"><b>1-3</b> Weapons</div>
+                <div class="key"><b>Right Click</b> Aim</div>
+                <div class="key"><b>Left Click</b> Action</div>
+                <div class="key"><b>Q</b> Wall</div>
+                <div class="key"><b>E</b> Ramp</div>
+                <div class="key"><b>C</b> Floor</div>
+                <div class="key"><b>R</b> Reload</div>
+            </div>
+        </div>
+        <div id="hud" style="display: none;">
+            <div id="crosshair">
+                <div class="crosshair-line top"></div>
+                <div class="crosshair-line bottom"></div>
+                <div class="crosshair-line left"></div>
+                <div class="crosshair-line right"></div>
+                <div class="crosshair-dot"></div>
+            </div>
+            <div id="hit-marker"></div>
+            <div id="kill-counter">☠ <span id="kill-count">0</span></div>
+            <div id="alive-counter">👥 <span id="alive-count">15</span> alive</div>
+            <div id="materials">🪵 <span id="mat-count">100</span></div>
+            <div id="inventory">
+                <div id="slot-1" class="slot active"><span class="icon">⛏️</span><span class="label">Pickaxe</span><span class="hotkey">1</span></div>
+                <div id="slot-2" class="slot"><span class="icon">🔫</span><span class="label">AR</span><span class="hotkey">2</span><div id="ammo-ar">30</div></div>
+                <div id="slot-3" class="slot"><span class="icon">🎯</span><span class="label">Shotgun</span><span class="hotkey">3</span><div id="ammo-sg">8</div></div>
+            </div>
+            <div id="health-shield">
+                <div id="shield"><div id="shield-bar"></div><span id="shield-num">50</span><span class="bar-icon">🛡️</span></div>
+                <div id="health"><div id="health-bar"></div><span id="health-num">100</span><span class="bar-icon">❤️</span></div>
+            </div>
+            <canvas id="minimap" width="180" height="180"></canvas>
+            <div id="kill-feed"></div>
+            <div id="damage-numbers"></div>
+            <div id="reload-indicator" style="display:none;">RELOADING...</div>
+        </div>
+        <div id="game-over" style="display: none;">
+            <h1 class="logo" style="color: #ff3333; text-shadow: 4px 4px 0 #000, 0 0 20px #ff3333;">ELIMINATED</h1>
+            <p id="final-stats"></p>
+            <button onclick="location.reload()">Play Again</button>
+        </div>
+        <div id="victory-screen" style="display: none;">
+            <h1 class="logo victory-text">VICTORY ROYALE!</h1>
+            <p id="victory-stats"></p>
+            <button onclick="location.reload()">Play Again</button>
+        </div>
+    </div>
+</body>
+</html>
